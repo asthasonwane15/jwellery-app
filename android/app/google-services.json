@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72296231593",
+    "project_id": "jwelleryapp-626ff",
+    "storage_bucket": "jwelleryapp-626ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72296231593:android:36fa023e31063b9cd52fb8",
+        "android_client_info": {
+          "package_name": "com.jwellery.jwelleryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFp_Pu-St67WsHHFBZCfy3Qu2YekrelO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
